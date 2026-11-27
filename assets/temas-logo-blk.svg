@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">TEMAS icon logo</title>
+  <desc id="desc">A square emblem with a seismic waveform and amber epicenter marker.</desc>
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="#0F2A3D"/>
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="none" stroke="#1FA6A1" stroke-width="6" opacity="0.65"/>
+  <circle cx="256" cy="256" r="156" fill="none" stroke="#1FA6A1" stroke-width="6" opacity="0.28"/>
+  <circle cx="256" cy="256" r="116" fill="none" stroke="#1FA6A1" stroke-width="4" opacity="0.45"/>
+  <path d="M126 304 L184 244 L226 274 L272 176 L322 228 L374 192" fill="none" stroke="#EAF6F4" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="272" cy="176" r="16" fill="#F4A340"/>
+  <circle cx="272" cy="176" r="32" fill="none" stroke="#F4A340" stroke-width="6" opacity="0.55"/>
+</svg>
